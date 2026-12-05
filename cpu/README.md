@@ -33,3 +33,4 @@ The goal is to answer:
 ## Case Studies
 
 - [High Load During RMAN Archive Purge](case-studies/01-rman-archive-purge-io-pressure.md)
+- [Four-Node RAC Slowdown, Elevated CPU Steal, and Node Evictions](case-studies/02-rac-slowdown-cpu-steal-and-node-evictions.md)
