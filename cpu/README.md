@@ -29,15 +29,7 @@ The goal is to answer:
 - [04 - Live CPU Pressure](04-live-cpu-pressure.md)
 - [05 - High Load Triage Checklist](05-high-load-triage-checklist.md)
 - [06 - CPU Timeline Collector](06-cpu-timeline-collector.md)
+  
+## Case Studies
 
-## Current Case Summary
-
-```text
-Node: NODE-CPU-1
-CPU count: 252
-Load average: invalid value near 2^32
-Run queue: low relative to CPU count
-CPU idle: about 90-95%
-I/O wait: 0%
-Conclusion: node is not CPU saturated; load average is invalid for diagnosis
-```
+- [High Load During RMAN Archive Purge](case-studies/01-rman-archive-purge-io-pressure.md)
