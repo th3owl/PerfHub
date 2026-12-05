@@ -212,3 +212,7 @@ top snapshots
 system messages
 ```
 These can prove whether the spike was CPU saturation or I/O wait.
+
+## Related Case Study
+
+- [High Load During RMAN Archive Purge](case-studies/01-rman-archive-purge-io-pressure.md)
